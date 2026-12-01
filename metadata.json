@@ -1,0 +1,6 @@
+{
+  "name": "PixelGuard: SY0-801",
+  "description": "A Scratch-inspired 16-bit pixel-art educational puzzle game for mastering CompTIA Security+ (SY0-801), designed for ADHD, visual, and older learners with audio narration and zero failure punishment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
